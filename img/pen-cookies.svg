@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs>
+<radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#d9a066"/><stop offset="1" stop-color="#3d2312"/></radialGradient>
+<radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe2b8" stop-opacity=".55"/><stop offset="1" stop-color="#ffe2b8" stop-opacity="0"/></radialGradient>
+<linearGradient id="body" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#15110e"/><stop offset=".35" stop-color="#4a3a2e"/><stop offset=".55" stop-color="#2a211b"/><stop offset="1" stop-color="#0d0a08"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d6d75"/><stop offset=".35" stop-color="#e9e9ee"/><stop offset=".6" stop-color="#9a9aa3"/><stop offset="1" stop-color="#55555c"/></linearGradient>
+<linearGradient id="oil" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8640c"/><stop offset=".45" stop-color="#f2c14e"/><stop offset="1" stop-color="#a8640c"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".2" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#fff" stop-opacity=".28"/></linearGradient>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<ellipse cx="300" cy="300" rx="230" ry="230" fill="url(#gl)"/>
+<g transform="rotate(-28 300 300)">
+<ellipse cx="300" cy="555" rx="40" ry="9" fill="#000" opacity=".3"/>
+<path d="M284 60 Q284 46 296 45 L304 45 Q316 46 316 60 L320 100 L280 100 Z" fill="#111"/>
+<rect x="276" y="98" width="48" height="10" rx="3" fill="url(#metal)"/>
+<rect x="278" y="106" width="44" height="92" rx="5" fill="#fff" opacity=".1"/>
+<rect x="282" y="132" width="36" height="62" rx="3" fill="url(#oil)"/>
+<rect x="295" y="108" width="10" height="90" fill="url(#metal)" opacity=".8"/>
+<rect x="278" y="106" width="44" height="92" rx="5" fill="url(#glass)" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+<rect x="274" y="196" width="52" height="12" rx="3" fill="url(#metal)"/>
+<rect x="274" y="206" width="52" height="330" rx="10" fill="url(#body)"/>
+<circle cx="300" cy="240" r="7" fill="#f6c27a" opacity=".9"/>
+<rect x="274" y="526" width="52" height="14" rx="5" fill="url(#metal)"/>
+</g>
+<text x="40" y="70" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" fill="#fff" letter-spacing="3" opacity=".95">RAKKON</text>
+<text x="560" y="568" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="38" fill="#fff">COOKIES</text>
+</svg>
